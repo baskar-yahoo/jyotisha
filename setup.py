@@ -51,7 +51,7 @@ setup(
   author_email='sanskrit-programmers@googlegroups.com',
 
   # Choose your license
-  license='MIT',
+  license='AGPL-3.0-or-later / GNU Affero General Public License v3 (AGPLv3)',
 
   # See https://pypi.python.org/pypi?%3Aaction=list_classifiers
   classifiers=[
